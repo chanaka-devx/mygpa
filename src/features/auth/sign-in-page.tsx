@@ -30,7 +30,7 @@ export function SignInPage() {
       <main className="flex min-h-[calc(100vh-73px)] items-center justify-center px-6 py-12">
         <div className="m3-card w-full max-w-md p-8 md:p-10">
           <div className="mb-7 flex justify-center">
-            <img src="/mcm-logo.svg" alt="MCM logo" width={64} height={64} />
+            <img src="/mcm-logo.png" alt="MCM logo" width={64} height={64} />
           </div>
           <h1 className="text-center text-3xl font-semibold tracking-tight text-on-surface">
             Sign in

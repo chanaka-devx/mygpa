@@ -85,7 +85,8 @@ Spreadsheet tabs and columns:
 
 ## UI Notes
 
-- Branding is MCM throughout; the old logo was replaced by `public/mcm-logo.svg`.
+- Branding is MCM throughout; the old logo was replaced by `public/mcm-logo.png`,
+  derived from the navy/blue/gold graduation-and-growth mark.
 - The landing page is intentionally minimal: logo, product name, one sentence,
   and Google sign-in.
 - The loading animation is a Material 3 circular progress indicator.

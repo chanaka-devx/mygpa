@@ -10,7 +10,7 @@ export function NewFeatureBanner({ onDismiss }: { onDismiss: () => void }) {
           </div>
           <div>
             <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-full bg-primary px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-on-primary">
+              <span className="rounded-full bg-tertiary px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-on-tertiary-container">
                 New Feature
               </span>
               <h3 className="text-sm font-semibold text-on-primary-container sm:text-base">

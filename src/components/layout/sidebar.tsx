@@ -34,7 +34,7 @@ export function Sidebar() {
     <div className="fixed hidden h-full min-h-screen w-full flex-col justify-between border-r border-outline-variant bg-surface-container text-on-surface md:flex sm:w-72">
       <div className="flex flex-col">
         <div className="flex items-center gap-3 px-5 pb-5 pt-7">
-          <img src="/mcm-logo.svg" alt="MCM logo" width={36} height={36} />
+          <img src="/mcm-logo.png" alt="MCM logo" width={36} height={36} />
           <div>
             <h1 className="text-xl font-semibold tracking-tight text-on-surface">MCM GPA</h1>
             <p className="mt-0.5 text-[11px] uppercase tracking-wide text-on-surface-variant">

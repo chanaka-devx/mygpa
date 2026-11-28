@@ -1,23 +1,27 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #0b57d0;
-  --color-primary-hover: #0a4bb2;
+  --color-primary: #062a68;
+  --color-primary-hover: #0a3b8f;
   --color-on-primary: #ffffff;
-  --color-primary-container: #d3e3fd;
-  --color-on-primary-container: #004a99;
-  --color-secondary: #565e71;
-  --color-secondary-container: #dae2f9;
-  --color-secondary-container-hover: #cdd7f2;
-  --color-on-secondary-container: #191c20;
-  --color-surface: #f8fafd;
-  --color-surface-container-low: #f2f4f9;
-  --color-surface-container: #eef1f6;
-  --color-surface-container-high: #e6eaf1;
-  --color-on-surface: #1f1f1f;
-  --color-on-surface-variant: #5f6368;
-  --color-outline: #747775;
-  --color-outline-variant: #c4c7c5;
+  --color-primary-container: #d9e6ff;
+  --color-on-primary-container: #001b49;
+  --color-secondary: #0b57d0;
+  --color-secondary-hover: #0847ad;
+  --color-secondary-container: #d8e6ff;
+  --color-secondary-container-hover: #c2d8ff;
+  --color-on-secondary-container: #001b49;
+  --color-tertiary: #f9ab00;
+  --color-tertiary-container: #ffe08a;
+  --color-on-tertiary-container: #5b3b00;
+  --color-surface: #f7f9ff;
+  --color-surface-container-low: #f0f4ff;
+  --color-surface-container: #e8efff;
+  --color-surface-container-high: #dde7ff;
+  --color-on-surface: #111a2e;
+  --color-on-surface-variant: #4d5a78;
+  --color-outline: #64748b;
+  --color-outline-variant: #c7d2e8;
   --color-error: #b3261e;
   --color-error-hover: #8c1d18;
   --color-error-container: #fce8e6;
@@ -26,11 +30,10 @@
   --color-success: #1e8e3e;
   --color-success-container: #e6f4ea;
   --color-on-success-container: #004d1f;
-  --color-warning: #b06000;
-  --color-warning-container: #fef7e0;
-  --color-on-warning-container: #5b3500;
-  --color-tertiary: #7d5260;
-  --color-inverse-surface: #303030;
+  --color-warning: #f9ab00;
+  --color-warning-container: #fff3cc;
+  --color-on-warning-container: #5b3b00;
+  --color-inverse-surface: #0b1f45;
   --font-sans: "Roboto", "Google Sans", "Arial", ui-sans-serif, system-ui, sans-serif;
 }
 

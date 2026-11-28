@@ -28,7 +28,7 @@ export function SiteHeader({ links }: SiteHeaderProps) {
     <header className="sticky top-0 z-50 border-b border-outline-variant bg-surface/95 backdrop-blur-xl">
       <div className="mx-auto flex items-center justify-between px-6 py-4">
         <div className="flex items-center space-x-3">
-          <img src="/mcm-logo.svg" alt="MCM logo" width={40} height={40} />
+          <img src="/mcm-logo.png" alt="MCM logo" width={40} height={40} />
           <div className="text-lg font-medium tracking-tight text-on-surface">MCM GPA</div>
         </div>
 
