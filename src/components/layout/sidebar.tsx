@@ -10,6 +10,7 @@ import {
 } from 'lucide-react'
 import { useAuthStore } from '@/features/auth/auth-store'
 import { CloudStatus } from '@/features/cloud/cloud-status'
+import { LegalLinks } from '@/components/shared/legal-links'
 
 const navItems = [
   { name: 'Home', href: '/dashboard', icon: Home },
@@ -93,6 +94,9 @@ export function Sidebar() {
       </div>
 
       <div className="px-3 pb-6">
+        <div className="px-4 pb-3">
+          <LegalLinks />
+        </div>
         <div className="mx-2 mb-3 h-px bg-outline-variant" />
         <button
           type="button"

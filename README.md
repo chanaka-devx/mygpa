@@ -7,6 +7,9 @@ then syncs all semester/module/settings/feedback data to that sheet.
 The frontend and backend are deployed as one Vercel project on one domain, so
 there are no CORS or cross-site cookie issues.
 
+Public legal pages are available at `/privacy` and `/terms`. The published
+contact address is `mcmstack@gmail.com`.
+
 ## Stack
 
 - React 19 + TypeScript + Vite 6

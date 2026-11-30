@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { LogOut, Menu, User, X } from 'lucide-react'
 import { useAuthStore } from '@/features/auth/auth-store'
 import { CloudStatus } from '@/features/cloud/cloud-status'
+import { LegalLinks } from '@/components/shared/legal-links'
 
 export interface HeaderLink {
   name: string
@@ -66,6 +67,7 @@ export function SiteHeader({ links }: SiteHeaderProps) {
             </Link>
           ))}
           {user && <CloudStatus compact />}
+          <LegalLinks className="mt-3" />
           {user && (
             <button
               type="button"

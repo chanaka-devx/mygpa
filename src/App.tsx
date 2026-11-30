@@ -8,6 +8,8 @@ import { SignInPage } from '@/features/auth/sign-in-page'
 import { DashboardPage } from '@/features/dashboard/dashboard-page'
 import { FeedbackPage } from '@/features/feedback/feedback-page'
 import { HelpPage } from '@/features/help/help-page'
+import { PrivacyPolicyPage } from '@/features/legal/privacy-policy-page'
+import { TermsPage } from '@/features/legal/terms-page'
 import { SettingsPage } from '@/features/settings/settings-page'
 
 const AnalyticsPage = lazy(() =>
@@ -33,6 +35,8 @@ export function App() {
       <Routes>
         <Route path="/" element={<LandingPage />} />
         <Route path="/signin" element={<SignInPage />} />
+        <Route path="/privacy" element={<PrivacyPolicyPage />} />
+        <Route path="/terms" element={<TermsPage />} />
         <Route path="/dashboard" element={<AppLayout />}>
           <Route index element={<DashboardPage />} />
           <Route

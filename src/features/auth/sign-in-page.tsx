@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import { Loader, ProgressSpinner } from '@/components/shared/loader'
 import { SiteHeader } from '@/components/layout/site-header'
 import { GoogleIcon } from '@/components/shared/google-icon'
+import { LegalLinks } from '@/components/shared/legal-links'
 import { useAuthStore } from './auth-store'
 
 export function SignInPage() {
@@ -27,7 +28,7 @@ export function SignInPage() {
   return (
     <div className="min-h-screen bg-surface">
       <SiteHeader links={[{ name: 'Home', href: '/' }]} />
-      <main className="flex min-h-[calc(100vh-73px)] items-center justify-center px-6 py-12">
+      <main className="flex min-h-[calc(100vh-73px)] flex-col items-center justify-center px-6 py-12">
         <div className="m3-card w-full max-w-md p-8 md:p-10">
           <div className="mb-7 flex justify-center">
             <img src="/mcm-logo.png" alt="MCM logo" width={64} height={64} />
@@ -57,6 +58,7 @@ export function SignInPage() {
             )}
           </button>
         </div>
+        <LegalLinks className="mt-7" />
       </main>
     </div>
   )
